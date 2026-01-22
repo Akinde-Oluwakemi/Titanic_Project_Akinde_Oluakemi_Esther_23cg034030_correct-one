@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Titanic Survival Prediction</h2>
+<form method="post">
+Pclass:<input name="pclass" required><br>
+Sex (0=Female,1=Male):<input name="sex" required><br>
+Age:<input name="age" required><br>
+Fare:<input name="fare" required><br>
+Embarked (0=C,1=Q,2=S):<input name="embarked" required><br>
+<button type="submit">Predict</button>
+</form>
+{% if prediction %}<h3>{{prediction}}</h3>{% endif %}
+</body>
+</html>
